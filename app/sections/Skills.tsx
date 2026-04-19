@@ -1,8 +1,10 @@
 'use client'
 import { useBody } from '../hooks/BodyProvider'
 import { useState, useEffect, useRef } from 'react'
-import { FaCode} from 'react-icons/fa'
-
+import { FaCode, FaEnvelope, FaSearchLocation, FaGithub, FaLinkedin, FaReddit} from 'react-icons/fa'
+import { FaDownload } from 'react-icons/fa6'
+import Link from 'next/link'
+import { div } from 'framer-motion/client'
 
 const Skills = () => {
 
@@ -39,67 +41,52 @@ const Skills = () => {
       },[])
   return (
     <div>
-        
-        <div className='p-7 mb-3 rounded-md bg-[hsl(220,30%,11%)] '>
-            <div className='flex gap-3'>
-                <FaCode className='mt-1 text-slate-300'/>  
-                <h1 className='text-xl man font-bold text-slate-300 tracking-wide'>Skills</h1>  
-            </div>
-            <p className='f mt-2 text-[hsl(220,15%,71%)]'>.......................</p>
-            <hr  className='mt-4 text-[hsl(220,15%,41%)]'/>
-            <div className='mt-6 man'>
-                <div className='flex gap-2'>
-                    <h1 className='text-[.87rem] text-slate-300 font-semibold'>Languages</h1>
-                    
-                </div>
-               
-                <p className='text-[hsl(220,15%,71%)] f  mt-2'>C/C++, Python, JavaScript / TypeScript, Java, Go, SQL, HTML, CSS.</p>
-            
-                <hr  className='mt-4 text-[hsl(220,15%,41%)]'/>
-            </div>
+    <div className=' max-xl:grid px-5 sm:justify-end '>
 
-             <div className='mt-6 f'>
-                <div className='flex gap-2'>
-                    <h1 className='text-[.86rem] font-semibold text-slate-300 man'>Frameworks & Libraries</h1>
-                   
-                </div>
 
-                <div  className='flex mt-3 gap-1 '>
-                    <h3 className='f text-slate-300'>Frontend / UI: </h3>
-                    <p className='text-[hsl(220,15%,71%)]  text-[.77rem] '>React, Tailwind, Next.js, vue, Svelte</p>
-                </div>
+       <div className='bg-[hsl(220,43%,13.5%)]  text-[hsl(220,15%,81%)] p-6 rounded-md font-sans text-[.9rem]' >
+        <h2 className='font-bold text-centr font-[monospace] text-base sm:text-[1.05rem] mb-2 '>Let's build something amazing together</h2>
+        <p className='text-[.83rem] font-sans text-[hsl(220,15%,61%)]'>I'm currently available for freelance projects and full-time opportunities.</p>
 
-                <div className='flex mt-3 gap-1'>
-                    <h3 className='f text-slate-300'>Backend(API): </h3>
-                    <p className='text-[hsl(220,15%,71%)]  text-[.77rem] '>Express.js, FastAPI, Flask, Node.js, Django, Springboot</p>
-                </div>
+        <div className='flex j max-sm:justify-start justify-start text-[hsl(220,15%,76%)]'>
+          <p className="ring- w-60 max-sm:w-full  text-center mt-5 bg-[hsl(220,35%,36%)]  justify-center rounded-full tex px-6 py-2.5 h-10 cursor-pointer">Let's talk →</p>
+        </div>
+        <div className='mt-6 flex gap-3 text-[hsl(220,15%,71%)]'>
+            <FaEnvelope className='mt-1'/>
+            <p>toushirou2002@gmail.com</p>
+        </div>
+       <div className='mt-3 flex gap-3 text-[hsl(220,15%,71%)]'>
+         <FaSearchLocation className='mt-1'/>
+         <p>Availanle worldwide</p>
+       </div>
+       <div className='flex mt-2 justify-start text-[hsl(220,15%,71%)]'>
+        <div className='flex gap-2 justify-center  max-sm:w-full ring-1 w-60 text-center mt-5 rounded-full tex px-6 py-[10px] h-10 cursor-pointer'>
+            <p className=" text-[.89rem]">Download <span className='text-[.75rem]'>CV</span> </p>
+            <FaDownload className='mt-1'  />
+          </div>
+       </div>
+ 
+       </div> 
 
-                <div className='flex mt-3 gap-1'>
-                    <h3 className='f text-slate-300'>Graphics: </h3>
-                    <p className='text-[hsl(220,15%,71%)]  text-[.77rem] '>raylib, SDL, OpenGL, Vulcan</p>
-                </div>
-                <div className='flex mt-3 gap-1'>
-                    <h3 className='f text-slate-300'>Database: </h3>
-                    <p className='text-[hsl(220,15%,71%)]  text-[.77rem] '>PostgreSQL, Mongodb, MySQL.</p>
-                </div>
-               
-                <hr  className='mt-4 text-[hsl(220,15%,41%)]'/>
-            </div>
-             <div className='mt-6  man'>
-                <div className='flex gap-2'>
-                    <h1 className='text-[.86rem] font-semibold text-slate-300'>Tools & Platforms</h1>
-                   
-                </div>
-                
-               
-                <p className='text-[hsl(220,15%,71%)] f text-[.77rem] mt-2'>Git, Github, Docker, Kafka, RabbitMQ, CI/CD, Redis, AWS, GCP, Postman, Azure, Figma,Vercel, Hostinger.</p>
-               
-                <hr ref={ref} className='mt-4  text-[hsl(220,15%,41%)] '/>
-                
-            </div>
-            <p className='tracking-wider f mt-2 text-[hsl(220,15%,71%)] text-end'>......................</p>
+
+        <div className='  rounded-md  p-7'>
+            <p ref={ref}  className='tracking-wider f mt-2 text-[hsl(220,15%,71%)] text-center'></p>
         </div>
 
+
+
+
+    </div>
+            <div className='  justify-center  ss flex text-[hsl(225,17%,31%)]   mt-8  mb-4  gap-5 text-2xl mb'>
+            <Link target='_blank' href="https://github.com/wheel-s"> <FaGithub className="mr-3 text-[1.4rem] cursor-pointer"/></Link>
+
+            <a  target='_blank' href="https://www.linkedin.com/in/ezra-george-0b5b062b3"> <FaLinkedin className="mr-3 text-[1.4rem] cursor-pointer"/></a>
+            <a  target='_blank' href="https://www.linkedin.com/in/ezra-george-0b5b062b3/"><FaReddit className="mr-3 text-[1.4rem] cursor-pointer"/></a>
+            <a  target='_blank' href="mailto:toshirou2002@gmail.com"><FaEnvelope className=" cursor-pointer text-[1.4rem]"/></a>
+              
+        
+        </div>
+        <p className='text-center mb-5 font-[monospace]'>Copyright  all rights reserved 2026</p>
 
     </div>
   )

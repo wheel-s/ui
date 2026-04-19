@@ -7,7 +7,7 @@ interface props{
 const Button = ({text}:props) => {
   return (
     <div>
-       <button  className="rounded-full  p-1 px-3.5 text-[#00fac0]  bg-[#143d4d]">{text||"JavaScript"}</button>
+       <button  className="rounded-full  text-[.82rem]   p-[.33rem] px-3.5 bg-[hsl(225,30%,12%)] ring-[hsl(220,25%,60%)] ring-1 text-[hsl(220,25%,86%)]">{text||"JavaScript"}</button>
     </div>
   )
 }

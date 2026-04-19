@@ -13,7 +13,7 @@ export default function Home() {
 
 
   return (
-   <main className=" overflow-hidden lg:flex lg:p-4 ">
+   <main className=" overflow-hidden  xl:flex lg:p-4 ">
 
        <BodyProvider>
 

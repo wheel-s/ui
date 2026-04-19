@@ -23,10 +23,24 @@
   }
 }
 
+
 body {
-  background: hsl(216, 65%, 11%);
+  
+  
+  /* background: hsl(216, 65%, 11%); */
+  /* background: hsl(222, 45%, 12%); */
+  background: radial-gradient( circle at 80% 20%,  hsl(233, 27%, 9%) );
+  /* background: radial-gradient( circle at top left,  hsl(225, 49%, 34%), transparent 50%),
+              radial-gradient(circle at bottom right, hsl(258, 50%, 28%), transparent 50%),
+              hsl(232, 45%, 10); */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  body {
+  margin: 0;
+  min-height: 100vh;
+
+
+}
 }
 
 .gri{
@@ -112,7 +126,7 @@ th{
 }
 .active{
   color: white;
-    animation:tada 1s;
+    animation:rubberBand 1s;
 }
 
 .svg{
@@ -247,4 +261,34 @@ animation: fadeBlur 2s 3s  forwards;
   hsla(220, 30%, 10%);
 
   
+}
+
+
+.glass2{
+  background-color: hsla(200, 7%, 24%, 0.1);
+  /* border:  1px solid rgba(255, 255, 255, 0.3); */
+  backdrop-filter: blur(1.2px);
+  box-shadow: 0 8px 32px rbgba(0,0,0,0.1);
+  color:#f8f8f8;
+  transition: all ease-in-out 1s;
+  opacity: 100;
+  animation: fadeIn .7s ;
+}
+
+.out{
+  transition: all ease-in-out 2s;
+  animation: fadeOut 2s;
+  opacity: 0;
+}
+
+
+.glass3{
+  background-color: hsla(220, 24%, 20%, .9);
+  /* border:  1px solid rgba(255, 255, 255, 0.3); */
+  backdrop-filter: blur(1px);
+  box-shadow: 0 8px 32px rbgba(0,0,0,0.1);
+  color:#f8f8f8;
+  transition: all ease-in-out 1s;
+  opacity: 100;
+  animation: fadeIn .7s ;
 }
