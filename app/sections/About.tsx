@@ -95,7 +95,7 @@ const About = () => {
         <section className="mt-15">
 
           <div className="flex mb-3">
-            <h1 className="font-bold text-lg">What I do  </h1>
+            <h1 className="font-bold text-lg text-white">What I do  </h1>
             <p className="mt-[.85px] ml-3"> ——</p>
             <p className="mt-[2.8px] ml-2">•  </p>
           </div>

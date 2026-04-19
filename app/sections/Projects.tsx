@@ -122,7 +122,7 @@ const Projects = () => {
         </section>
 
       <div className="flex mt-16 xl:mt-10 hovr:text-[hsl(166,100%,49%)]">
-        <Link  href='archive' className='flex ring-1 rounded-full p-4 h-14 py-4  w-60  mb-12 sm:mt-18'>
+        <Link  href='archive' className='flex ring-white ring-1 rounded-full p-4 h-14 py-4  w-60  mb-12 sm:mt-18'>
           <h1 className=' text-slate-300  mb-7 font-bold hover:text-[#00fac0] '>View Full Project Archive </h1>
           <p className=' ml-3 text-md text-white max-sm:ml-1.5'>→</p>         
           </Link> 

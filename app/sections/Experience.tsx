@@ -88,8 +88,8 @@ const Experience = () => {
 
         </section>
 
-        <div className="flex mt-14 lg:mt-20  hovr:text-[hsl(166,100%,49%)]">
-           <Link href='/resume.pdf' className="flex ring-1 rounded-full p-4 h-12 py-3">
+        <div className="flex mt-14 lg:mt-20 hovr:text-[hsl(166,100%,49%)]">
+           <Link href='/resume.pdf' className="flex ring-1 ring-white rounded-full p-4 h-12 py-3">
             <h1 className=" text-slate-300   font-semibold text-md tracking-wide  hover:text-[#00fac0] man" >View Full Resume </h1>
             <p className="  ml-2 rotate-[-15deg] text-white text-md hover:text-[#00fac0]  max-sm:rotate-[-29deg] max-sm:ml-1.5">→</p>
            </Link> 

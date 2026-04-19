@@ -26,11 +26,11 @@ const Header = () => {
         <div className="p-5 flex justify-between mb-10  rounded-sm">
           <div className="flex gap-3">
             <Image src={dp} alt="dp" className="rounded-full h-12" width={50} onClick={()=>{modal?setModal(false):setModal(true)}}/>
-            <p className="mt-3 tracking-wide cursor-pointer font-semibold">Wheel-s.</p>
+            <p className="mt-3 tracking-wide cursor-pointer text-white font-semibold">Wheel-s.</p>
             <span className="mt-2.5 -ml-0.75 cursor-pointer text-white">....</span>
           </div>
          
-         <BsThreeDotsVertical size={15} className="cursor-pointer mt-3.5 scale-x-220 scale-y-150" onClick={()=>{bar?setBar(false):setBar(true)}}/>
+         <BsThreeDotsVertical size={15} className="cursor-pointer text-white mt-3.5 scale-x-220 scale-y-150" onClick={()=>{bar?setBar(false):setBar(true)}}/>
          
 
         </div>
@@ -38,7 +38,7 @@ const Header = () => {
             {bar && <Bar bar={bar} set={setBar}/>}
         <div className="   m xl:mt-0">
             <h1 className="text-[1rem] text-center -ml-1 text-stone-300  font-sans tracking-[.9px] sm:text-[1.03rem]">Hi, I'm George Ezra!</h1>
-            <div className="flex gap-2 -mt-1 justify-center">
+            <div className="flex gap-2 -mt-1 justify-center text-white">
               <p className="tracking-wide text-xl">....</p> 
               <p className="text-blue -mt-[.5px] text-3xl ">———</p>
             </div>
@@ -56,7 +56,7 @@ const Header = () => {
 
         <article className="flex justify-center text-sm  gap-10 max-sm:gap-5 mt-5 mb-7 tracking-wide">
           <p className="ring-[.6x] rounded-full bg-[hsl(220,35%,36%)]  px-7 sm:px-9 h-10 py-2.5  cursor-pointer">About Me</p>
-          <p className="ring-1 rounded-full px-6 py-2.5 sm:px-9 sm:h-10 h-9.5 cursor-pointer">Lets talk →</p>
+          <p className="ring-1 rounded-full text-white ring-white px-6 py-2.5 sm:px-9 sm:h-10 h-9.5 cursor-pointer">Lets talk →</p>
         </article>
       </div>
         <div className="hidden  xl:block p-7 mt-5 ">
